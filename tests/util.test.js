@@ -17,7 +17,7 @@ eval(content);
 ].forEach((testCase) => {
   test(`Number ${testCase.number} square should be ${testCase.expected}`, () => {
     var actual = square(testCase.number);
-    assert(actual, testCase.expected);
+    assert.equal(actual, testCase.expected);
   });
 });
 
@@ -33,6 +33,6 @@ eval(content);
 ].forEach((testCase) => {
   test(`Number ${testCase.number} cube should be ${testCase.expected}`, () => {
     var actual = cube(testCase.number);
-    assert(actual, testCase.expected);
+    assert.equal(actual, testCase.expected);
   });
 });
