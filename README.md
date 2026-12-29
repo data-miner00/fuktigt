@@ -20,7 +20,7 @@ Playing with Grunt.js
 
 ## Prerequisites
 
-- Support Node.js v22.
+- Support Node.js v18 to v26.
 
 ## Getting Started
 
