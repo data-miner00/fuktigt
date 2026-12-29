@@ -26,7 +26,7 @@ Playing with Grunt.js
 
 1. Install packages with `npm i`.
 2. Build the artifacts with `grunt` or `npm run build`.
-3. Run tests with `npm test`
+3. Run tests with `grunt test` or `npm test`
 
 ## Resources
 

@@ -5,7 +5,7 @@
 module.exports = function (grunt) {
   grunt.config(
     "welcomeMessage",
-    grunt.option("welcome") || "Welcome to the build process!"
+    grunt.option("welcome") || "Welcome to the build process!",
   );
   grunt.config("root", "./");
   grunt.config("srcPath", "<%= root %>src");
