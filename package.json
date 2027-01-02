@@ -1,6 +1,6 @@
 {
   "name": "fuktigt",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Trying out Grunt.js",
   "main": "dist/app.js",
   "scripts": {
@@ -8,8 +8,7 @@
     "build-custom": "grunt --welcome=\"Hello, World!\"",
     "test": "node --test",
     "touch": "grunt test-env",
-    "watch": "grunt watch",
-    "cloc": "cloc . --vcs=git --exclude-list-file=package-lock.json"
+    "watch": "grunt watch"
   },
   "keywords": [
     "grunt",
