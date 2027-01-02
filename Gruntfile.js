@@ -38,6 +38,7 @@ module.exports = function (grunt) {
     "uglify",
     "copy",
     "compress",
+    "size",
   ]);
 
   // Build everything, then serve it and reload the browser on changes

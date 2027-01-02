@@ -28,6 +28,7 @@ Playing with Grunt.js
 2. Build the artifacts with `grunt` or `npm run build`.
 3. Run tests with `grunt test` or `npm test`
 4. Develop with `grunt serve` or `npm run serve`. This serves `dist` at port `8000` and hot reloads on changes.
+5. Check the raw, minified and gzipped build sizes with `grunt size`. It also runs at the end of every build.
 
 ## Resources
 
