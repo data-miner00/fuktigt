@@ -6,6 +6,7 @@
   "scripts": {
     "build": "grunt",
     "build-custom": "grunt --welcome=\"Hello, World!\"",
+    "serve": "grunt serve",
     "test": "node --test",
     "touch": "grunt test-env",
     "watch": "grunt watch"
@@ -24,6 +25,7 @@
     "grunt-contrib-coffee": "^2.1.0",
     "grunt-contrib-compress": "^2.0.0",
     "grunt-contrib-concat": "^2.1.0",
+    "grunt-contrib-connect": "^5.0.1",
     "grunt-contrib-copy": "^1.0.0",
     "grunt-contrib-cssmin": "^5.0.0",
     "grunt-contrib-jshint": "^3.2.0",

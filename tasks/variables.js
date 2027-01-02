@@ -7,7 +7,7 @@ module.exports = function (grunt) {
     "welcomeMessage",
     grunt.option("welcome") || "Welcome to the build process!",
   );
-  grunt.config("root", "./");
+  grunt.config("root", "");
   grunt.config("srcPath", "<%= root %>src");
   grunt.config("distPath", "<%= root %>dist");
   grunt.config("zipPath", "<%= root %>artifacts");

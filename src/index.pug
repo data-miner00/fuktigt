@@ -1,3 +1,21 @@
-html 
-  h1 Hello World
-  p(style="color: violet") Lorem ipsum dolor sit amet.
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1")
+    title fuktigt
+    link(rel="stylesheet", href="styles.min.css")
+  body
+    #header
+    h1 Hello World
+    nav
+      ul
+        li Pug
+        li Sass
+        li Less
+        li CoffeeScript
+    .sidebar Sidebar
+    article
+      p(style="color: azure") Lorem ipsum dolor sit amet.
+    script(src="util.js")
+    script(src="app.min.js")
